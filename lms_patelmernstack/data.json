@@ -1,0 +1,48 @@
+[
+    {
+      "courseTitle": "Introduction to Programming",
+      "subTitle": "Learn the basics of programming",
+      "description": "This course covers the fundamentals of programming using Python.",
+      "category": "Programming",
+      "courseLevel": "Beginner",
+      "coursePrice": 49.99,
+      "courseThumbnail": "https://www.google.com/shopping/product/15302672098695434350?q=programming+books&sca_esv=c53d5fb6c0eb33ca&rlz=1C1CHBF_enIN1133IN1133&biw=1536&bih=730&sxsrf=ADLYWIIy7w028uz5Jgcd3CveCwYtThK_Yg:1735825247518&uact=5&oq=programming+books&gs_lp=Egtwcm9kdWN0cy1jYyIRcHJvZ3JhbW1pbmcgYm9va3MyBRAAGIAEMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I5jFQlgRY-zBwBXgAkAEBmAGCAqABqyaqAQcwLjEyLjEyuAEDyAEA-AEBmAIYoAKaH6gCAcICChAAGIAEGEMYigXCAgwQABiABBhDGIoFGArCAgcQABiABBgNwgIHEAAYgAQYCsICBxAjGCcY6gKYAwKIBgGSBwY1LjguMTGgB6-AAQ&sclient=products-cc&prds=eto:17061850060254217150_0,pid:3925701355433545725&sa=X&ved=0ahUKEwijiZn-lNeKAxUfbfUHHa9RLtcQ8gII_AkoAA"
+    },
+    {
+      "courseTitle": "Advanced Web Development",
+      "subTitle": "Master web development with modern technologies",
+      "description": "An in-depth course on web development using React and Node.js.",
+      "category": "Web Development",
+      "courseLevel": "Advance",
+      "coursePrice": 199.99,
+      "courseThumbnail": "https://www.google.com/shopping/product/13302259320206054725?q=programming+books&sca_esv=c53d5fb6c0eb33ca&rlz=1C1CHBF_enIN1133IN1133&biw=1536&bih=730&sxsrf=ADLYWIIy7w028uz5Jgcd3CveCwYtThK_Yg:1735825247518&uact=5&oq=programming+books&gs_lp=Egtwcm9kdWN0cy1jYyIRcHJvZ3JhbW1pbmcgYm9va3MyBRAAGIAEMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I5jFQlgRY-zBwBXgAkAEBmAGCAqABqyaqAQcwLjEyLjEyuAEDyAEA-AEBmAIYoAKaH6gCAcICChAAGIAEGEMYigXCAgwQABiABBhDGIoFGArCAgcQABiABBgNwgIHEAAYgAQYCsICBxAjGCcY6gKYAwKIBgGSBwY1LjguMTGgB6-AAQ&sclient=products-cc&prds=eto:17722402095196335261_0,pid:1664893494235702617,rsk:PC_2525949209117347740&sa=X&ved=0ahUKEwijiZn-lNeKAxUfbfUHHa9RLtcQ8gIImAooAA"
+    },
+    {
+      "courseTitle": "Data Science with Python",
+      "subTitle": "Analyze and visualize data",
+      "description": "Learn how to work with data using Python, including libraries like Pandas and Matplotlib.",
+      "category": "Data Science",
+      "courseLevel": "Medium",
+      "coursePrice": 149.99,
+      "courseThumbnail": "https://www.google.com/shopping/product/13302259320206054725?q=programming+books&sca_esv=c53d5fb6c0eb33ca&rlz=1C1CHBF_enIN1133IN1133&biw=1536&bih=730&sxsrf=ADLYWIIy7w028uz5Jgcd3CveCwYtThK_Yg:1735825247518&uact=5&oq=programming+books&gs_lp=Egtwcm9kdWN0cy1jYyIRcHJvZ3JhbW1pbmcgYm9va3MyBRAAGIAEMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I5jFQlgRY-zBwBXgAkAEBmAGCAqABqyaqAQcwLjEyLjEyuAEDyAEA-AEBmAIYoAKaH6gCAcICChAAGIAEGEMYigXCAgwQABiABBhDGIoFGArCAgcQABiABBgNwgIHEAAYgAQYCsICBxAjGCcY6gKYAwKIBgGSBwY1LjguMTGgB6-AAQ&sclient=products-cc&prds=eto:17722402095196335261_0,pid:1664893494235702617,rsk:PC_2525949209117347740&sa=X&ved=0ahUKEwijiZn-lNeKAxUfbfUHHa9RLtcQ8gIImAooAA"
+    },
+    {
+      "courseTitle": "Graphic Design Basics",
+      "subTitle": "Create stunning designs",
+      "description": "Understand the principles of graphic design and create professional-quality graphics.",
+      "category": "Design",
+      "courseLevel": "Beginner",
+      "coursePrice": 29.99,
+      "courseThumbnail": "https://www.google.com/shopping/product/13302259320206054725?q=programming+books&sca_esv=c53d5fb6c0eb33ca&rlz=1C1CHBF_enIN1133IN1133&biw=1536&bih=730&sxsrf=ADLYWIIy7w028uz5Jgcd3CveCwYtThK_Yg:1735825247518&uact=5&oq=programming+books&gs_lp=Egtwcm9kdWN0cy1jYyIRcHJvZ3JhbW1pbmcgYm9va3MyBRAAGIAEMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I5jFQlgRY-zBwBXgAkAEBmAGCAqABqyaqAQcwLjEyLjEyuAEDyAEA-AEBmAIYoAKaH6gCAcICChAAGIAEGEMYigXCAgwQABiABBhDGIoFGArCAgcQABiABBgNwgIHEAAYgAQYCsICBxAjGCcY6gKYAwKIBgGSBwY1LjguMTGgB6-AAQ&sclient=products-cc&prds=eto:17722402095196335261_0,pid:1664893494235702617,rsk:PC_2525949209117347740&sa=X&ved=0ahUKEwijiZn-lNeKAxUfbfUHHa9RLtcQ8gIImAooAA"
+    },
+    {
+      "courseTitle": "Machine Learning Essentials",
+      "subTitle": "Build intelligent systems",
+      "description": "An introduction to machine learning concepts and practical applications.",
+      "category": "Artificial Intelligence",
+      "courseLevel": "Advance",
+      "coursePrice": 249.99,
+      "courseThumbnail": "https://www.google.com/shopping/product/13302259320206054725?q=programming+books&sca_esv=c53d5fb6c0eb33ca&rlz=1C1CHBF_enIN1133IN1133&biw=1536&bih=730&sxsrf=ADLYWIIy7w028uz5Jgcd3CveCwYtThK_Yg:1735825247518&uact=5&oq=programming+books&gs_lp=Egtwcm9kdWN0cy1jYyIRcHJvZ3JhbW1pbmcgYm9va3MyBRAAGIAEMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I5jFQlgRY-zBwBXgAkAEBmAGCAqABqyaqAQcwLjEyLjEyuAEDyAEA-AEBmAIYoAKaH6gCAcICChAAGIAEGEMYigXCAgwQABiABBhDGIoFGArCAgcQABiABBgNwgIHEAAYgAQYCsICBxAjGCcY6gKYAwKIBgGSBwY1LjguMTGgB6-AAQ&sclient=products-cc&prds=eto:17722402095196335261_0,pid:1664893494235702617,rsk:PC_2525949209117347740&sa=X&ved=0ahUKEwijiZn-lNeKAxUfbfUHHa9RLtcQ8gIImAooAA"
+    }
+  ]
+  

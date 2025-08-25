@@ -1,0 +1,33 @@
+[
+    {
+      "lectureTitle": "Introduction to the Course",
+      "videoUrl": "https://youtu.be/NkwFxeHARqc?si=v_yqqo--mF_RrNHv",
+      "publicId": "lecture1",
+      "isPreviewFree": true
+    },
+    {
+      "lectureTitle": "Understanding the Basics",
+      "videoUrl": "https://youtu.be/NkwFxeHARqc?si=v_yqqo--mF_RrNHv",
+      "publicId": "lecture2",
+      "isPreviewFree": false
+    },
+    {
+      "lectureTitle": "Advanced Techniques Explained",
+      "videoUrl": "https://youtu.be/NkwFxeHARqc?si=v_yqqo--mF_RrNHv",
+      "publicId": "lecture3",
+      "isPreviewFree": true
+    },
+    {
+      "lectureTitle": "Practical Examples",
+      "videoUrl": "https://youtu.be/NkwFxeHARqc?si=v_yqqo--mF_RrNHv",
+      "publicId": "lecture4",
+      "isPreviewFree": false
+    },
+    {
+      "lectureTitle": "Course Wrap-Up",
+      "videoUrl": "https://youtu.be/NkwFxeHARqc?si=v_yqqo--mF_RrNHv",
+      "publicId": "lecture5",
+      "isPreviewFree": true
+    }
+  ]
+  
